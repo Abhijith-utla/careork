@@ -1,0 +1,20 @@
+# CareOrchestrator AI - Backend Dependencies
+# Python 3.10+ recommended. Install: pip install -r requirements.txt
+
+# Web framework
+fastapi
+uvicorn
+
+# Database & Supabase
+supabase
+python-dotenv
+
+# Data validation & serialization
+pydantic
+pydantic-settings
+
+# HTTP client (for trigger-agents → Dify/webhook integration)
+httpx
+
+# UUID handling
+uuid6
