@@ -43,3 +43,7 @@ htmlcov/
 
 # Supabase (if you have local files)
 .supabase/
+
+
+NEXT_STEPS.md
+PROJECT.docx

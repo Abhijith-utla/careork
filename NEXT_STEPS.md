@@ -44,7 +44,10 @@ backend/
    - Go to: **Settings → API**
    - Copy:
      - **Project URL** (looks like `https://xxxxx.supabase.co`)
+    
      - **service_role key** (NOT the anon key - scroll down to find it)
+     
+
 
 3. **Create Database Tables**
    - Go to: **SQL Editor** (left sidebar)
